@@ -155,7 +155,7 @@ vmprint_level(pagetable_t pagetable, int level, uint64 va)
     uint64 pa = PTE2PA(pte);
 
     for(int d = level; d <= 2; d++)
-      printf(d == level ? ".." : " ..");
+      printf(" ..");
     printf("%p: pte %p pa %p\n", (void*)child_va, (void*)pte, (void*)pa);
 
     // no R/W/X bits means this points to a lower-level table.
